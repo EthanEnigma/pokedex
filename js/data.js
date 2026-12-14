@@ -111,6 +111,8 @@ function getImage(sprites) {
  */
 function formatHeight(decimeters) {
   // TODO ★★ À toi de jouer. Pourquoi et indices : page de l'étape 1, section « formatHeight et formatWeight ».
+  const heightMeter = (decimeters / 10).toLocaleString('fr-FR', { minimumFractionDigits: 1 }) + " m"
+  return heightMeter
 }
 
 /**
