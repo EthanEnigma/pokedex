@@ -131,6 +131,8 @@ function formatHeight(decimeters) {
  */
 function formatWeight(hectograms) {
   // TODO ★★ À toi de jouer. Pourquoi et indices : page de l'étape 1, section « formatHeight et formatWeight ».
+  const weightKg = (hectograms / 10).toLocaleString('fr-FR', { minimumFractionDigits: 1 }) + " kg"
+  return weightKg
 }
 
 /**
