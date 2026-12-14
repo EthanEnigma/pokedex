@@ -40,6 +40,8 @@ const STAT_LABELS = {
  */
 function formatNumber(id) {
   // TODO ★ À toi de jouer. Pourquoi et indices : page de l'étape 1, section « formatNumber ».
+  const formatedNum = "000" + id.toString()
+  return formatedNum.slice(-3)
 }
 
 /**
