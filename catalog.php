@@ -18,11 +18,11 @@ $pokemons = [
   <?php foreach ($pokemons as $pokemon): ?>
     <li>
       <div class="card">
-        <span class="card-number"><?= str_pad($pokemon['id'], 3, '0', STR_PAD_LEFT) ?></span>
+        <span class="card-number">#<?= str_pad($pokemon['id'], 3, '0', STR_PAD_LEFT) ?></span>
         <img class="card-image" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/<?= $pokemon['id'] ?>.png" alt="" width="72" height="72">
-        <span class="card-name"></span>
+        <span class="card-name"><?= htmlspecialchars($pokemon['name']) ?></span>
       </div>
     </li>
   <?php endforeach; ?>
 </ul>
-<?php // TODO 5 ★★ À toi de jouer : colle ici le bas de la page (partials/footer.php). Pourquoi, découpage et indices : page de l'étape 4, section « TODO 5 ». ?>
+<?php ?>
