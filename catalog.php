@@ -12,15 +12,14 @@ $pokemons = [
     ['id' => 25, 'name' => 'Pikachu', 'type' => 'Électrik'],
 ];
 
-// TODO 4 ★★ À toi de jouer : colle ici le haut de la page (partials/header.php). Pourquoi, découpage et indices : page de l'étape 4, section « TODO 4 ».
 ?>
-<p class="status"><?= count($pokemons) ?> Pokémon</p>
+<p class="status"><?= count($pokemons) . " Pokémon" ?></p>
 <ul class="grid">
-  <?php foreach($pokemons as $pokemon): ?>
+  <?php foreach ($pokemons as $pokemon): ?>
     <li>
       <div class="card">
-        <span class="card-number"></span>
-        <img class="card-image" src="" alt="" width="72" height="72">
+        <span class="card-number"><?= str_pad($pokemon['id'], 3, '0', STR_PAD_LEFT) ?></span>
+        <img class="card-image" src="<?=  ?>" alt="" width="72" height="72">
         <span class="card-name"></span>
       </div>
     </li>
