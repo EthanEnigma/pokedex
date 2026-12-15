@@ -312,7 +312,7 @@ function showDetail(id) {
   currentPokemon = pokemon;
 
   // La couleur de la fiche vient du type principal.
-  document.querySelector('#view-detail').dataset.type = pokemon.types[0].key;
+  document.querySelector('#view-detail').dataset.type = pokemon.types[0]?.key ?? '';
 
   // Les textes et l'image.
   document.querySelector('#detail-name').textContent = pokemon.name;
