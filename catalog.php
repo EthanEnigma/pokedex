@@ -19,7 +19,7 @@ $pokemons = [
     <li>
       <div class="card">
         <span class="card-number"><?= str_pad($pokemon['id'], 3, '0', STR_PAD_LEFT) ?></span>
-        <img class="card-image" src="<?=  ?>" alt="" width="72" height="72">
+        <img class="card-image" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/<?= $pokemon['id'] ?>.png" alt="" width="72" height="72">
         <span class="card-name"></span>
       </div>
     </li>
