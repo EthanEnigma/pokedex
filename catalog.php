@@ -12,6 +12,7 @@ $pokemons = [
     ['id' => 25, 'name' => 'Pikachu', 'type' => 'Électrik'],
 ];
 
+require __DIR__ . '/partials/header.php';
 ?>
 <p class="status"><?= count($pokemons) . " Pokémon" ?></p>
 <ul class="grid">
@@ -25,4 +26,4 @@ $pokemons = [
     </li>
   <?php endforeach; ?>
 </ul>
-<?php ?>
+<?php require __DIR__ . '/partials/footer.php'; ?>
