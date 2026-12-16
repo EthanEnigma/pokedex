@@ -11,6 +11,12 @@ services:
     volumes:
       - db-data:/var/lib/mysql
       - ./database:/docker-entrypoint-initdb.d:ro
+  phpmyadmin:
+    image: phpmyadmin:5
+    environment:
+      PMA_HOST: db
+    ports:
+      - 8081:80
 
 volumes:
   db-data:
